@@ -31,16 +31,4 @@ foundry-ppe-safety-monitor/
 └── README.md
 ```
 
-## Project Phases
-1. **Phase 1 — Find & Choose PPE Datasets** *(In Progress)* — see [docs/dataset_shortlist.md](docs/dataset_shortlist.md)
-2. **Phase 2 — Prepare Datasets** — see [notebooks/01_ppe_dataset_exploration_and_prep.ipynb](notebooks/01_ppe_dataset_exploration_and_prep.ipynb)
-3. **Phase 3 — Choose Pretrained Model & Fine-Tune**
-4. **Phase 4 — Test on Video Files**
-5. **Phase 5 — Test with Webcam**
-6. **Phase 6 — Build FastAPI Backend & React Dashboard**
-7. **Phase 7 — Connect RTSP CCTV Cameras**
 
-## Reference Documents
-- [AI Worker Safety Monitoring System Project Workflow](docs/AI%20Worker%20Safety%20Monitoring%20System%20Project%20Workflow.pdf)
-- [Foundry Worker Safety Dashboard Mockup](docs/Foundry%20Worker%20Safety%20Dashboard%20(1).pdf)
-- Google Colab Workspace: `https://colab.research.google.com/drive/1Kea3TJ-OKJUbHtMZcCnWg7L2fe61VXFy`
